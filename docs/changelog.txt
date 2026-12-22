@@ -1,5 +1,5 @@
 Better Genshin Impact 版本更新日志
-最后更新: 2026/12/22 01:40:25
+最后更新: 2026/12/22 23:37:56
 数据来源: https://github.com/babalae/better-genshin-impact/releases
 
 ================================================================================
@@ -8,7 +8,7 @@ Better Genshin Impact 版本更新日志
 发布时间: 2026/12/9 03:22:40
 状态: 正式版本
 更新内容:
-新增原神启动参数设置、桌面分身自动登录和诊断面板，自动秘境通知可附带奖励明细与汇总。
+新增原神启动参数设���、桌面分身自动登录和诊断面板，自动秘境通知可附带奖励明细与汇总。
 
 ### 启动与截图
 
@@ -29,7 +29,7 @@ Better Genshin Impact 版本更新日志
 - 优化自动连招从 OpenAI 兼容服务获取模型列表的流程，获取成功后自动回填规范的服务地址 (#3935) @batvbs
 - 更新自动连招使用的角色战术资料，补充米提亚和瓦列里，并修正夏洛蒂、白术等角色的技能描述 (#3892 #3981) @FishmanTheMurloc
 
-### 地图追踪与传送
+### 地图追踪与传��
 
 - 新增瓦雷莎战技赶路，支持根据夜魂状态衔接两段夜魂疾冲 (#3933) @guamian1337
 - 补齐多名法器角色的普攻采集配置，支持用对应元素的普通攻击采集 (#3971) @zaodonganqi
@@ -48,7 +48,7 @@ Better Genshin Impact 版本更新日志
 ### 通知
 
 - 飞书通知升级为交互卡片 2.0，卡片展示任务结果并支持附带截图 (#3909 #3924) @iteemoo6 @batvbs（共同作者 tangchengzhen）
-- 自动秘境开启奖励识别后，每轮领奖通知附带奖励明细，任务结束通知附带汇总 (#3757) @Cuptu
+- 自动秘境开启奖励识别���，每轮领奖通知附带奖励明细，任务结束通知附带汇总 (#3757) @Cuptu
 
 ### 其他
 
@@ -61,9 +61,9 @@ Better Genshin Impact 版本更新日志
 - 自动分解圣遗物时会重试识别「快速选择」按钮，避免按钮出现较慢导致分解提前中止 (#4000)
 - 修复一条龙启动任务清理残留按键时误弹任务列表右键菜单的问题 (#3926)
 - 重复点击兑换码入口时复用已打开的窗口，并在窗口最小化时恢复显示 (#3929)
-- 修复虚拟显示器��动导致 AI 推理设置的 DirectML 设备列表重复显示同一张显卡的问题 (#3998 #3976) @fengfeng-qwq
+- 修复虚拟显示器驱动导致 AI 推理设置的 DirectML 设备列表重复显示同一张显卡的问题 (#3998 #3976) @fengfeng-qwq
 - 修复覆盖安装时清理掉已有 `Plugins` 目录的问题 (#4006)
-- 修复特定 SDK 环境下生成的发布包缺少运行所需 DLL 的问题 (#3970) @zaodonganqi
+- 修复��定 SDK 环境下生成的发布包缺少运行所需 DLL 的问题 (#3970) @zaodonganqi
 - 游戏语言设置仅列出已有识别文本的语言，个别识别词条缺少翻译时回退为简体中文
 - 修复 Windows 资源管理器重启后 BetterGI 托盘图标丢失的问题 (#3966)
 - 移除「窗口类名优先检测」选项，统一游戏窗口查找方式 (#3986) @guamian1337
@@ -163,7 +163,7 @@ GitHub页面: https://github.com/babalae/better-genshin-impact/releases/tag/0.67
 ### 地图追踪
 
 - 修复万叶拾取配置无法正确生效的问题 (#3579) @Bedrockx
-- 扩大大地图左上角界面遮挡区域的点击避让范围，减少��送误点 (#3688) @1004452714
+- 扩大大地图左上角界面遮挡区域的点击避让范围，减少传送误点 (#3688) @1004452714
 
 ### JS脚本
 
@@ -220,7 +220,7 @@ GitHub页面: https://github.com/babalae/better-genshin-impact/releases/tag/0.66
 
 ### 截图器
 
-- 新增 Windows Graphics Capture V2 截图模式，支持 GPU BGR 打包、CPU 转换回退和可选帧率限制 (#3630) @guamian1337
+- 新增 Windows Graphics Capture V2 截��模式，支持 GPU BGR 打包、CPU 转换回退和可选帧率限制 (#3630) @guamian1337
 - 新增“窗口类名优先检测”模式，未命中时自动回退进程窗口与原有检测方式 (#3569) @guamian1337
 
 
@@ -240,13 +240,13 @@ GitHub页面: https://github.com/babalae/better-genshin-impact/releases/tag/0.66
 
 - 新增“根据提升指南选择秘境”，可识别培养目标并选择含需求角色的最高难度关卡 (#3632) @lele
 - 自动地脉花修复按星期配置与至冬地域切换，统一通过冒险之证定位地脉花并细分通知事件 (#3523 #3605) @ddaodan
-- 自动邀约修复目标分支选择和已选状态干扰，并改善分支下拉列表滚动 (#3517) @Yukinoshita52
+- 自动邀约修复目标分支选择和已选状态干扰，并改善��支下拉列表滚动 (#3517) @Yukinoshita52
 - 容忍角色名称 OCR 的相近字误识别，提高角色选择稳定性 (#3613) @1004452714
 - 修复寻找阿圆时异步任务提前结束与取消链路失效的问题
 - 优化遮罩窗口性能与状态切换：未启用指标时不再采样，日志框隐藏后仍可用快捷键恢复 (#3606 #3638) @guamian1337 @RRRR623
 - 修复自定义按键注册表读取，支持自动判断或手动选择国服、国际服配置来源 (#3239)
 - 修复多实例日志分析无法识别 fakeLog 的问题（也就是日志分析无法分析JS日志的问题）
-- 主窗口支持本地自定义背景，可调整透明度和填充方式，并提供旋转、裁剪与��览 (#3533) @Serendipty1251
+- 主窗口支持本地自定义背景，可调整透明度和填充方式，并提供旋转、裁剪与预览 (#3533) @Serendipty1251
 - 修复“AI 推理设备设置 - 更多”无法打开及部分按钮前景色异常 (#3604 #3664) @loosheng @zaodonganqi
 - 修复背包数量 OCR 首尾空白和物品图标后台保存时的对象释放问题 (#3532) @taozhe6
 - 修正 BgiWorld 模型缓存命名，避免与其他模型缓存混淆 (#3553) @DZXH-TX
@@ -263,7 +263,7 @@ GitHub页面: https://github.com/babalae/better-genshin-impact/releases/tag/0.65
 更新内容:
 本次适配原神7.0至冬内容，新增自动演奏和自动拾取白名单，优化地图传送稳定性。
 
-**新增自动演奏，支持多种曲谱格式、筛选播放与自动切换乐器 (#3419)**
+**新增自动演奏，支持多种曲谱格��、筛选播放与自动切换乐器 (#3419)**
 
 
 ### 原神7.0适配
@@ -273,7 +273,7 @@ GitHub页面: https://github.com/babalae/better-genshin-impact/releases/tag/0.65
 - 新增至冬地脉花点位与配套路线，并补充挪德卡莱路线 (#3450) @ddaodan
 
 ### 自动拾取
-- **新增白名单模用于解决经常误点击的问题**，支持独立配置��取与排除规则并更新名单资源 (#3447)
+- **新增白名单模用于解决经常误点击的问题**，支持独立配置拾取与排除规则并更新名单资源 (#3447)
 
 ### 地图追踪
 - 新增法尔伽、夜兰战技赶路，优化玛薇卡跳飞与赶路配置 (#3400 #3418) @Bedrockx
@@ -290,7 +290,7 @@ GitHub页面: https://github.com/babalae/better-genshin-impact/releases/tag/0.65
 - 优化奖励页就绪检测与数量识别，减少奖励汇总遗漏 (#3476 #3494) @1004452714
 
 ### 桌面分身
-- 新增独立静音，切换后自动重新连接 RDP (#3406)
+- 新增独立静音，切换后自动���新连接 RDP (#3406)
 - 桌面分身软件启动游戏时自动清理与桌面分身冲突的窗口和分辨率参数
 
 
@@ -308,12 +308,12 @@ GitHub页面: https://github.com/babalae/better-genshin-impact/releases/tag/0.65
 - 修复主窗口最大化时部分对话框未相对父窗口居中的问题 (#3487) @breadgrocery
 - 新增禁用键鼠监听选项 (#3503) @guamian1337
 - 获取剪贴板兑换码时忽略 URL，避免把链接内容误识别为兑换码 (#3470) @girl-dream
-- 新增 Gotify 通知渠道，支持配置服务地址、App Token、优先级和发送测试 (#3485) @sgpublic
+- 新增 Gotify 通知渠道，支持配置服务地址、App Token、优���级和发送测试 (#3485) @sgpublic
 - 修复遮罩总开关关闭后仍会启动 FPS 采样的问题 (#3430) @guamian1337
 - 遮罩 UI 缩放改为默认关闭
 - 修复领取奖励后退出阿圆对话不稳定的问题，确保返回主世界 (#3467)
 - 优化自动剧情弹出页判断，避免关闭手动打开的聊天历史等页面，并支持英勇纪行界面 (#3452)
-- 开发者工具：新增 Recognition 模板素材制作工具，支持本地图片��响应式锚定搜索区域与预览
+- 开发者工具：新增 Recognition 模板素材制作工具，支持本地图片、响应式锚定搜索区域与预览
 - 日志分析兼容实例标识引入前的旧版日志 (#3458)
 
 GitHub页面: https://github.com/babalae/better-genshin-impact/releases/tag/0.64.0
@@ -416,7 +416,7 @@ GitHub页面: https://github.com/babalae/better-genshin-impact/releases/tag/0.63
 - 新增 MeoW 通知推送支持 (#3187) @pboymt
 - 优化兑换码提醒和弹窗，支持国服、国际服分栏展示及分别控制通知 (#3207 #3217) @zaodonganqi
 - **新增 PP-OCRv6 模型，优化 Paddle OCR 的小图、缩放与检测框坐标处理** (#3202) @zaodonganqi
-- Windows Graphics Capture HDR 模式下传送选项使用阈值后OCR (#3134) @Jac0b-Shi
+- Windows Graphics Capture HDR 模式下传���选项使用阈值后OCR (#3134) @Jac0b-Shi
 - 启动调整 BetterGI 进程优先级为普通（解决windows计划任务启动软件时候变成低优先级进程的问题）
 - 修复地图遮罩空荧酒馆地图部分独立地图的数据筛选
 - 优化任务状态机的转场等待与当前节点重试判定，避免中间态超时被误计为当前节点重试 (#3182) @ShadowLemoon
@@ -444,9 +444,9 @@ GitHub页面: https://github.com/babalae/better-genshin-impact/releases/tag/0.61
 发布时间: 2026/5/24 22:19:34
 状态: 正式版本
 更新内容:
-原神 6.6 版本适配（新角色、空之神殿地图、传送点、七圣召唤），莉奈��挖矿改用 YOLO 模型等
+原神 6.6 版本适配（新角色、空之神殿地图、传送点、七圣召唤），莉奈娅挖矿改用 YOLO 模型等
 
-### 版本适配
+### 版��适配
 - 新增 6.6 角色识别数据
 - 更新七圣召唤角色牌配置至 6.6 (#3132) @haokaiyang
 - 更新传送点数据 (#3128) @JamisHoo
@@ -471,11 +471,11 @@ GitHub页面: https://github.com/babalae/better-genshin-impact/releases/tag/0.61
 - 增强幽境危战鲁棒性 (#3050) @ShadowLemoon
 
 ### JS脚本
-- 为 JS 脚本提供 HTML 遮罩功能，支持点击穿透模式切��� (#2975 #3100) @zaodonganqi @1004452714
+- 为 JS 脚本提供 HTML 遮罩功能，支持点击穿透模式切换 (#2975 #3100) @zaodonganqi @1004452714
 - BvLocator 支持异步重试回调、动态参数重载、超时和重试间隔设置 (#3106 #3117) @1004452714
 - 脚本引擎提供对战斗策略目录的访问 (#3111) @1004452714
 - 添加通过 OCR 识别当前角色 UID 的 JS API (#2988) @Kirito520Asuna
-- JS 获取小地图位置坐标新增 matchingMethod 参数
+- JS ��取小地图位置坐标新增 matchingMethod 参数
 - 修复某些 JS 回调在突然终止后弹出 v8 报错 (#3072) @zaodonganqi
 - 修复模块被导入时副作用代码被重复执行 (#3070) @breadgrocery
 
@@ -545,7 +545,7 @@ GitHub页面: https://github.com/babalae/better-genshin-impact/releases/tag/0.60
 发布时间: 2026/3/27 03:03:33
 状态: 正式版本
 更新内容:
-- 回滚快捷传送支持自动点击按钮的功能 #1599 
+- 回滚快捷���送支持自动点击按钮的功能 #1599 
 - 自动烹饪支持满熟练度自动停止任务 #2958
 - JS脚本文件夹支持文件重命名功能 (#2960) @Hijiwos
 - 地图追踪添加不切换队伍配置，在自动地脉花功能上使用 #2955 @ddaodan
@@ -559,7 +559,7 @@ GitHub页面: https://github.com/babalae/better-genshin-impact/releases/tag/0.59
 更新内容:
 ## 自动烹饪
 **自动烹饪修改成独立任务** (#2949)
-- 解决了了仙跳墙无法烹饪成功的问题
+- 解决了了��跳墙无法烹饪成功的问题
 - 支持连续对一个菜品进行烹饪
 
 ## 实时任务
@@ -570,7 +570,7 @@ GitHub页面: https://github.com/babalae/better-genshin-impact/releases/tag/0.59
 ## 独立任务
 - 兼容从其他人尘歌壶传送回大地图多一个弹窗的场景 #1599 
 - **修复最小化时候截图失败导致截图器没法正常截图，导致主界面卡顿的问题** #2939  #2851 
-- 删除 Starward 协议��册 相关日志 
+- 删除 Starward 协议注册 相关日志 
 - 自动地脉花支持领奖后扫描掉落物 (#2928) @Tristan-sdu
 - 增加对话区判定次数 #2936 
 - 优化TpTask惯性导航（误识别），处理初始未识别 (#2920) @physligl
@@ -583,7 +583,7 @@ GitHub页面: https://github.com/babalae/better-genshin-impact/releases/tag/0.59
 - 选择鱼饵增加等待时间，以降低鱼饵尚未出现时执行动作的频率 (#2900) @FishmanTheMurloc
 
 ## 其他
-- **修复JSON序列化问题，本质原因是OCR模块指针指向的内存出现错误，感谢群友 焦糖玛奇朵
+- **修复JSON序列化问题，本质原因是OCR模块指针指向的内存出现错误，感谢群友 焦���玛奇朵
  提供环境协助定位！**。
 - **删除多余的启动游戏逻辑，解决启动一条龙时弹出多游戏启动失败的警告的问题** #2943 #2942 
 - 检查游戏内小地图锁定配置 #1371 
@@ -670,10 +670,10 @@ GitHub页面: https://github.com/babalae/better-genshin-impact/releases/tag/0.58
 
 ## 地图遮罩
 - **优化地图遮罩UI，添加快捷键** (#2775) @zaodonganqi
-- 地图遮罩开关实时生效，关闭时立即隐藏
+- 地图遮罩开关实���生效，关闭时立即隐藏
 - 独立任务运行时自动关闭地图遮罩，避免干扰
 - 日志遮罩扩大行数显示限制 (#2773) @zaodonganqi
-- UI变化后30s内所有触发器执行一遍，**解决地图遮罩控件部分场景下残留的问题（同时���修复了黑屏不点击的问题）**
+- UI变化后30s内所有触发器执行一遍，**解决地图遮罩控件部分场景下残留的问题（同时也修复了黑屏不点击的问题）**
 
 ## 地图追踪
 - 优化换队拾取，仅在配置了万叶队伍时才执行换队操作 (#2748) @this-Fish
@@ -701,7 +701,7 @@ GitHub页面: https://github.com/babalae/better-genshin-impact/releases/tag/0.57
 更新内容:
 ## 地图遮罩
 
-新增地图遮罩功能，启用后会在地图左下方展示地图遮罩配���按钮。
+新增地图遮罩功能，启用后会在地图左下方展示地图遮罩配置按钮。
 
 选择物品类型后会直接在原神上展示地图标点，并支持两种数据源：
 - 米游社提瓦特大地图
@@ -730,7 +730,7 @@ GitHub页面: https://github.com/babalae/better-genshin-impact/releases/tag/0.57
 - tp.json 元数据更新，更新秘境选择的材料展示 @JamisHoo
 - 更新WPF-UI版本至最新，并修复主题展示问题
 - 修复报错窗口可能是其他语言的问题 #1846
-- 修复部分场景下修改原神分辨率，但是不重��启动器的问题
+- 修复部分场景下修改原神分辨率，但是不重启启动器的问题
 - 独立出自动剧情的自定义选项,JS调用时允许忽略内置选项条件 (#2639) @1004452714
 - 点击完毕后加入延时，解决部分TP失败的问题 #2672 #2670
 - 自动拾取文本识别帧间连续性检查 (#2676) @zaodonganqi
@@ -821,7 +821,7 @@ GitHub页面: https://github.com/babalae/better-genshin-impact/releases/tag/0.55
 - **修复自动秘境使用指定树脂数量超出实际树脂数量时，不会自动退出秘境的问题**
 - 修复重复退出秘境的问题
 - 优化战斗相关的内存释放 (#2416) @kaedelcb
-- 优化自动战斗出战角色识别，修复部分场景下无法正常识别出战角色的问题
+- 优化自动战斗出战角色识别，修复��分场景下无法正常识别出战角色的问题
 - 延长秘境载入判断时间 #2470
 
 ## 地图追踪
@@ -877,7 +877,7 @@ GitHub页面: https://github.com/babalae/better-genshin-impact/releases/tag/0.54
 - 修复部分场景下偶发的遮罩窗口不展示问题 @JamisHoo
 - 优化聚集材料命令/联机时禁止自动派遣 (#2374) @kaedelcb
 - 修复 AutoDomainParam 泛型定义 @breadgrocery
-- 修复角色识别失败保存图片路径不正确的问题 (#2354) @zaodonganqi
+- 修复角色���别失败保存图片路径不正确的问题 (#2354) @zaodonganqi
 - 脚本仓库支持导入私有仓库 @ShadowLemoon
 - 单测代码优化 @FishmanTheMurloc
 
@@ -891,7 +891,7 @@ GitHub页面: https://github.com/babalae/better-genshin-impact/releases/tag/0.53
 状态: 正式版本
 更新内容:
 ## 新增兑换码信息窗口
-- 展示最新兑换���，在主窗口右上角点击进入
+- 展示最新兑换码，在主窗口右上角点击进入
 - 一键兑换
 - 实时获取前瞻兑换码信息
 
@@ -911,12 +911,12 @@ GitHub页面: https://github.com/babalae/better-genshin-impact/releases/tag/0.53
 - 地图追踪脚本支持指定地图匹配方式
 - 新增战后琴拾取/地图追踪聚材料命令 (#2320) @kaedelcb
 - 优化盾奶位功能/旋转寻敌 (#2292) @kaedelcb
-- 挪德卡莱中心点更新（修复不会自动选择挪德卡莱的问题）/联机时不执行自动派遣 (#2323) @kaedelcb
+- 挪德卡莱中心点���新（修复不会自动选择挪德卡莱的问题）/联机时不执行自动派遣 (#2323) @kaedelcb
 
 ## JS脚本 & 通知
 - 添加ServerChan通知 (#2235) @nullpluto
 - CountInventoryItem新增支持复数物品的计数，并在Dispatcher中向JavaScript暴露此种使用方式 (#2267) @FishmanTheMurloc
-- 提供自���义参数的 自动秘境 与 自动战斗 方法 (#2299) @1004452714
+- 提供自定义参数的 自动秘境 与 自动战斗 方法 (#2299) @1004452714
 - 重构邮件通知器以支持 465 端口和 587端口 (#2327) @xdd-bubble-tea
 - 支持自定义脚本仓库地址 @ddaodan
 - 支持在脚本中进行 HTTP 请求，并实现 URL 级别细粒度控制和 UI 提示  (#2331)
@@ -1032,7 +1032,7 @@ GitHub页面: https://github.com/babalae/better-genshin-impact/releases/tag/0.50
 - 程序支持 attach 控制台输出
 - 新增自动走向附近地脉花（宝箱图标）的Task，暂未对外 (#2073) @iris10086
 - JS脚本、地图追踪页面markdown文件加载修改为WPF原生的展示方式 (#2017) @Datouyu666
-- **修复B服���录无法使用的问题** (#2037) @zaodonganqi
+- **修复B服登录无法使用的问题** (#2037) @zaodonganqi
 - 独立任务七圣召唤，支持 js 端传入自定义策略 #1972
 - JS脚本中 KeyPress 语法针对功能键也采取直接触发的方式 #2071
 - 新增更多更新渠道，拆分原来的默认渠道，提升更新速度与稳定性
@@ -1063,7 +1063,7 @@ GitHub页面: https://github.com/babalae/better-genshin-impact/releases/tag/0.49
 ## 独立任务
 - 自动秘境优化进入适配限时双倍 @kaedelcb
 - 新增开发用的截取物品图标独立任务 (#1856) @FishmanTheMurloc
-- 自动秘境换队从在门口切换修改为在进门后切换；原粹识���优化 (#1866) @kaedelcb
+- 自动秘境换队从在门口切换修改为在进门后切换；原粹识别优化 (#1866) @kaedelcb
 - **新增独立任务自动使用兑换码，自动识别剪切板中的兑换码** (#1895)
 - 检测战斗结束增加旋转寻找敌人实验性功能 (#1960) @kaedelcb
 - 修复万叶长E拾取判断的CD计算错误 (#1958) @kaedelcb
@@ -1080,7 +1080,7 @@ GitHub页面: https://github.com/babalae/better-genshin-impact/releases/tag/0.49
 - 调度器添加地图追踪文件时自动聚焦搜索框 (#1916) @Arkadegong
 - 调度器配置中增加执行成功任务跳过执行配置 (#1893) @mfkvfhpdx
 - 解决调度器为空时程序假死问题 (#1947) @Datouyu666
-- 重构添加地图追踪任务页面的搜索功能，同时添加深度搜索功能。修复了搜索功能形同虚设，只能搜索最表面父文件夹的问题。 (#1980) @Datouyu666
+- 重构添加地图追踪任务页面的搜索功能，同时添加深度搜索功能。修复了搜索��能形同虚设，只能搜索最表面父文件夹的问题。 (#1980) @Datouyu666
 
 ## 地图追踪
 - **实现分层地图的识别，优化视角识别算法**@Limint
@@ -1099,7 +1099,7 @@ GitHub页面: https://github.com/babalae/better-genshin-impact/releases/tag/0.49
 - 修复地图追踪中角色公转的场景，持续角度一直未在5度内时，直接强制等到转向到目标位置 #1644
 
 ## 通知
-- 给telegramNotifier添加代理功能支持 (#1890) @xoipz
+- 给telegramNotifier添加代理功能���持 (#1890) @xoipz
 - 修复 webhook 通知新版本报错的问题 @wy3057
 - 新增 Discord 通知 (#1903) @Small-Ku
 
@@ -1135,8 +1135,8 @@ GitHub页面: https://github.com/babalae/better-genshin-impact/releases/tag/0.48
 
 ## 自动拾取
 * 优化文字识别功能，使用新的文字区域检测方式减少CPU消耗（**不会出现 100% CPU的情况了**）
-* 默认不开启���取白名单机制，减少无用的OCR识别
-* 软件自带默认黑名单与用户配置黑名单拆分，不会再出现用户配置的黑名单被覆盖的情况了
+* 默认不开启拾取白名单机制，减少无用的OCR识别
+* 软件自带默认黑名单与用户配置黑名单拆分，不会再出现用户配置的黑名单被覆盖的情况��
 * 配置黑白名单可实时生效
 * 修复自动拾取展示文本可能缺失标点的问题
 * 更新自动拾取默认黑名单列表 @RRRR623 
@@ -1184,7 +1184,7 @@ GitHub页面: https://github.com/babalae/better-genshin-impact/releases/tag/0.47
 ## 改动
 * 修复非 1080P 窗口下（2K、4K等），自动秘境无法正常使用树脂的问题
 * 修复只有原粹树脂情况下，用尽树脂时无法正常退出秘境的问题
-* 修复其他树脂存在，但是原粹树脂耗尽的情况下，会自动退出秘境的问题
+* 修复其他树脂存在，但是���粹树脂耗尽的情况下，会自动退出秘境的问题
 
 
 🌩️ [Github 下载太慢？ 点我访问更多更新渠道](https://bettergi.com/download.html)
@@ -1215,11 +1215,11 @@ GitHub页面: https://github.com/babalae/better-genshin-impact/releases/tag/0.46
 * 通过点位配置，支持在未识别点位情况下，从大地图中心点来识别坐标。 #1526 @mfkvfhpdx
 * 挖矿策略修改为只执行一个角色
 * 大剑挖矿策略修改，以及移除卡齐娜 @MisakaAldrich
-* 解决在回到主界面场景下卡��活界面的问题 @mfkvfhpdx 
+* 解决在回到主界面场景下卡复活界面的问题 @mfkvfhpdx 
 * 战斗后自动拾取优化 @Scarlet1ssimo
 * 将路径追踪相关的日志改为debug级别 (#1645) (#1684) @Patrick-Ze
 
-## 脚本仓库
+## ���本仓库
 * 修改底层下载逻辑，下载源从CF更换为更多Git仓库
 * 去除自动更新逻辑，改为手动更新，减少上游压力
 * 地图追踪和JS脚本添加 README.md 的详情展示
@@ -1260,7 +1260,7 @@ GitHub页面: https://github.com/babalae/better-genshin-impact/releases/tag/0.46
 状态: 正式版本
 更新内容:
 ## 截图器
-* **修复 0xc0000005 闪退问题** @Takaranoao
+* **修复 0xc0000005 闪退问���** @Takaranoao
 * 修复WGC关闭时候报错 #1419
 
 ## 自动拾取
@@ -1285,7 +1285,7 @@ GitHub页面: https://github.com/babalae/better-genshin-impact/releases/tag/0.46
 - 修复飞行过程中CPU飙升的问题
 - 修复4号位地图追踪时不切人的放技能的问题
 - **地图特征使用二进制文件存储，减小文件体积，大幅提升特征数据加载速度** @shatyuka
-- 为凌晨4点领取月卡的逻辑添加了更多触发点 @mfkvfhpdx
+- 为凌晨4点领取月卡的逻���添加了更多触发点 @mfkvfhpdx
 - 打开地图时判断是否存在探索奖励，并自动领取（需要在设置中打开） @mfkvfhpdx 
 - 战斗后拾取逻辑小优化 @Scarlet1ssimo 
 - 识别选择队伍后队伍切换成功的场景，减少因为切换时间过长而引发的队伍切换失败的问题 #1457
@@ -1304,7 +1304,7 @@ GitHub页面: https://github.com/babalae/better-genshin-impact/releases/tag/0.46
 - 遮罩窗口UI优化支持缩放，日志窗口添加阴影 (#1477、#1478)  @shatyuka
 - 修复快速传送（手动触发）后自动拾取失效的问题 #1130
 - 自动剧情关闭弹出页前判断是否是大地图的弹出页面，以防误识别 #1466
-- 发送通知时，添加延迟让图片先发送，时间戳与事件之间添加换行 @MisakaAldrich
+- 发送通知时，添加延迟让图片先发送，时间戳与事件之间��加换行 @MisakaAldrich
 - 修复提示框内容过长时，对话框无法完整显示的问题 (#1513) @breadgrocery
 - 优化一些报错和日志提示
 - 支持5.6新角色的识别
@@ -1337,7 +1337,7 @@ GitHub页面: https://github.com/babalae/better-genshin-impact/releases/tag/0.44
 状态: 正式版本
 更新内容:
 * 依赖库OpenCvSharp4、PaddleOCR版本更新 @Takaranoao
-* 修复 BitBlt 会崩溃的问题，以及 BitBlt 性能的极致优化 @Takaranoao
+* 修复 BitBlt 会崩溃的问题，以及 BitBlt 性能的极致���化 @Takaranoao
 * WGC帧率控制
 * WGC反复启停优化 @FishmanTheMurloc
 * JS脚本能力添加 @physligl
