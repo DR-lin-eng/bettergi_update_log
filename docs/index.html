@@ -43,7 +43,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",s
 <p>版本更新日志 - 静态页面</p>
 </div>
 <div class="info">
-<strong>最后更新:</strong> 2026/12/22 23:37:56 | <strong>版本数:</strong> 30 | <a href="changelog.json">JSON</a> | <a href="changelog.txt">TXT</a> | <a href="changelog.md">MD</a>
+<strong>最后更新:</strong> 2026/12/23 23:35:49 | <strong>版本数:</strong> 30 | <a href="changelog.json">JSON</a> | <a href="changelog.txt">TXT</a> | <a href="changelog.md">MD</a>
 </div>
 <div class="releases">
 <div class="release">
@@ -51,7 +51,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",s
 <h2><a href="https://github.com/babalae/better-genshin-impact/releases/tag/0.68.0" target="_blank">0.68 小优化</a></h2>
 <div class="meta"><span class="version">版本: 0.68.0</span><span>发布: 2026/12/9 03:22:40</span></div>
 </div>
-<div class="body"><pre>新增原神启动参数设���、桌面分身自动登录和诊断面板，自动秘境通知可附带奖励明细与汇总。
+<div class="body"><pre>新增原神启动参数设置���桌面分身自动登录和诊断面板，自动秘境通知可附带奖励明细与汇总。
 
 ### 启动与截图
 
@@ -72,7 +72,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",s
 - 优化自动连招从 OpenAI 兼容服务获取模型列表的流程，获取成功后自动回填规范的服务地址 (#3935) @batvbs
 - 更新自动连招使用的角色战术资料，补充米提亚和瓦列里，并修正夏洛蒂、白术等角色的技能描述 (#3892 #3981) @FishmanTheMurloc
 
-### 地图追踪与传��
+### 地图追踪与传送
 
 - 新增瓦雷莎战技赶路，支持根据夜魂状态衔接两段夜魂疾冲 (#3933) @guamian1337
 - 补齐多名法器角色的普攻采集配置，支持用对应元素的普通攻击采集 (#3971) @zaodonganqi
@@ -91,7 +91,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",s
 ### 通知
 
 - 飞书通知升级为交互卡片 2.0，卡片展示任务结果并支持附带截图 (#3909 #3924) @iteemoo6 @batvbs（共同作者 tangchengzhen）
-- 自动秘境开启奖励识别���，每轮领奖通知附带奖励明细，任务结束通知附带汇总 (#3757) @Cuptu
+- 自动秘境开启奖励识别后，每轮领奖通知附带奖励明细，任务结束通知附带汇总 (#3757) @Cuptu
 
 ### 其他
 
@@ -106,7 +106,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",s
 - 重复点击兑换码入口时复用已打开的窗口，并在窗口最小化时恢复显示 (#3929)
 - 修复虚拟显示器驱动导致 AI 推理设置的 DirectML 设备列表重复显示同一张显卡的问题 (#3998 #3976) @fengfeng-qwq
 - 修复覆盖安装时清理掉已有 `Plugins` 目录的问题 (#4006)
-- 修复��定 SDK 环境下生成的发布包缺少运行所需 DLL 的问题 (#3970) @zaodonganqi
+- 修复特定 SDK 环境下生成的发布包缺少运行所需 DLL 的问题 (#3970) @zaodonganqi
 - 游戏语言设置仅列出已有识别文本的语言，个别识别词条缺少翻译时回退为简体中文
 - 修复 Windows 资源管理器重启后 BetterGI 托盘图标丢失的问题 (#3966)
 - 移除「窗口类名优先检测」选项，统一游戏窗口查找方式 (#3986) @guamian1337
@@ -128,13 +128,13 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",s
 ### 自动战斗
 
 - 优化实验性自动连招的模型接入与建树调试，支持 Anthropic 服务商和实时行为树预览 (#3728 #3745 #3765) @FishmanTheMurloc @TWJohnJohn20116
-- 修复部分系统区域设置下战斗策略的小数秒数解析错误，避免等待时间异常或策略执行失败 (#3876) @AstralunaProject
+- 修复部分系统区域设置下战斗策略的小数秒数解析错误��避免等待时间异常或策略执行失败 (#3876) @AstralunaProject
 - 补充夜兰长按元素战技的冷却时间，改善技能冷却判断 (#3795)
 
 ### 地图追踪
 
 - 扩充元素采集支持的角色，统一根据角色配置选择普攻或元素战技进行采集 (#3752 #3813) @zmvw235 @zaodonganqi
-- 优化大地��打开、地图分层切换及传送确认过程的识别等待与重试时序
+- 优化大地图打开、地图分层切换及传送确认过程的识别等待与重试时序
 - 修复“获取当前大地图中心点位置”快捷键使用错误地图识别的问题 (#3742) @1004452714
 
 ### 音乐演奏
@@ -260,7 +260,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",s
 
 ### 截图器
 
-- 新增 Windows Graphics Capture V2 截��模式，支持 GPU BGR 打包、CPU 转换回退和可选帧率限制 (#3630) @guamian1337
+- 新增 Windows Graphics Capture V2 截图模式，支持 GPU BGR 打包、CPU 转换回退和可选帧率限制 (#3630) @guamian1337
 - 新增“窗口类名优先检测”模式，未命中时自动回退进程窗口与原有检测方式 (#3569) @guamian1337
 
 
@@ -272,7 +272,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",s
 ### 通知
 
 - 新增 QQ 官方通知，支持私聊与群聊、文字与截图，并可自动绑定 OpenID (#3530 #3547 #3581) @tianshan233
-- 新增微信 Clawbot 通知，支持扫码绑定、文字与截图，并改善图片推送与会话过期提示 (#3542 #3558 #3573) @tianshan233
+- 新增微信 Clawbot 通知，支持扫码���定、文字与截图，并改善图片推送与会话过期提示 (#3542 #3558 #3573) @tianshan233
 - 一条龙结束后可推送原粹树脂、浓缩树脂和每日委托奖励汇总及截图，识别失败时降级为部分结果 (#3540) @antecanis8
 
 
@@ -280,7 +280,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",s
 
 - 新增“根据提升指南选择秘境”，可识别培养目标并选择含需求角色的最高难度关卡 (#3632) @lele
 - 自动地脉花修复按星期配置与至冬地域切换，统一通过冒险之证定位地脉花并细分通知事件 (#3523 #3605) @ddaodan
-- 自动邀约修复目标分支选择和已选状态干扰，并改善��支下拉列表滚动 (#3517) @Yukinoshita52
+- 自动邀约修复目标分支选择和已选状态干扰，并改善分支下拉列表滚动 (#3517) @Yukinoshita52
 - 容忍角色名称 OCR 的相近字误识别，提高角色选择稳定性 (#3613) @1004452714
 - 修复寻找阿圆时异步任务提前结束与取消链路失效的问题
 - 优化遮罩窗口性能与状态切换：未启用指标时不再采样，日志框隐藏后仍可用快捷键恢复 (#3606 #3638) @guamian1337 @RRRR623
@@ -302,7 +302,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",s
 </div>
 <div class="body"><pre>本次适配原神7.0至冬内容，新增自动演奏和自动拾取白名单，优化地图传送稳定性。
 
-**新增自动演奏，支持多种曲谱格��、筛选播放与自动切换乐器 (#3419)**
+**新增自动演奏，支持多种曲谱格式、筛选播放与自动切换乐器 (#3419)**
 
 
 ### 原神7.0适配
@@ -329,7 +329,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",s
 - 优化奖励页就绪检测与数量识别，减少奖励汇总遗漏 (#3476 #3494) @1004452714
 
 ### 桌面分身
-- 新增独立静音，切换后自动���新连接 RDP (#3406)
+- 新增独立静音，切换后自动重新连接 RDP (#3406)
 - 桌面分身软件启动游戏时自动清理与桌面分身冲突的窗口和分辨率参数
 
 
@@ -347,7 +347,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",s
 - 修复主窗口最大化时部分对话框未相对父窗口居中的问题 (#3487) @breadgrocery
 - 新增禁用键鼠监听选项 (#3503) @guamian1337
 - 获取剪贴板兑换码时忽略 URL，避免把链接内容误识别为兑换码 (#3470) @girl-dream
-- 新增 Gotify 通知渠道，支持配置服务地址、App Token、优���级和发送测试 (#3485) @sgpublic
+- 新增 Gotify 通知渠道，支持配置服务地址、App Token、优先级和发送测试 (#3485) @sgpublic
 - 修复遮罩总开关关闭后仍会启动 FPS 采样的问题 (#3430) @guamian1337
 - 遮罩 UI 缩放改为默认关闭
 - 修复领取奖励后退出阿圆对话不稳定的问题，确保返回主世界 (#3467)
@@ -376,7 +376,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",s
 - 新增角色战技赶路，支持多名角色与连续赶路模式，并完善体力判断和下车逻辑 (#3280 #3319 #3328 #3336 #3367) @Bedrockx
 - **重构传送任务的滑动方式与候选点位寻找** (#3258) @physligl
 - 补充隐居处传送点数据 (#3324) @JamisHoo
-- 优化传送���选文字的识别 (#3345) @Jac0b-Shi
+- 优化传送候选文字的识别 (#3345) @Jac0b-Shi
 - 新增低血量回复时机设置，可选择任意路径点、仅传送点或不回复 (#3283) @Bedrockx
 - 修复路径追踪转圈时按住前进键导致无法正确转向的问题 (#3310) @Bedrockx
 
@@ -394,7 +394,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",s
 - 修复战后扫描拾取的转向和时长配置，使配置组设置正确生效 (#3119 #3377) @cookie981 @LiquidCrystalWatermelon
 
 ### JS脚本
-- 新增队伍角色重组和角色养成信息识别接口，可读取角色等级、武��与天赋信息 (#3248 #3371) @1004452714
+- 新增队伍角色重组和角色养成信息识别接口，可读取角色等级、武器与天赋信息 (#3248 #3371) @1004452714
 - 扩展地图脚本接口，支持读取订阅路线文本、点击大地图坐标并返回标准摄像机角度 (#3252 #3317) @Patrick-Ze @1004452714
 - 新增共享战斗策略执行接口，并修复任务间取消令牌和当前角色状态污染 (#3288 #3353) @Bedrockx
 - 拆分前往合成台与合成树脂接口，新增 `genshin.GoCraftResin` (#3364) @1004452714
@@ -431,12 +431,12 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",s
 
 ### 自动战斗
 - 新增 JSON 战斗策略，支持条件表达式、动作优先级与技能状态判断，并接入自动战斗、自动秘境、自动首领讨伐、自动地脉花、自动幽境危战和地图追踪战斗 (#3196) @mno
-- 优化新一键宏的停止与按键释��逻辑，避免键鼠按下状态残留 (#3192) @cookie981
+- 优化新一键宏的停止与按键释放逻辑，避免键鼠按下状态残留 (#3192) @cookie981
 - 调整一键强化宏，取消强化后切换详情菜单的额外点击 (#3218) @Patrick-Ze
 
 
 ### 独立任务
-- **新增自动首领讨伐**，支持独立任务、一条龙和 JS 调用，提供首领、队伍、战斗策略、讨伐次数、树脂补充、死亡重试与回神像等配置，并优化征讨之花领奖流程 (#3180 #3211) @1004452714
+- **新增自动首领讨伐**，支持独立任务、一条龙和 JS 调用，提供首领、队伍、战斗策略、讨伐次数、树脂补充、死���重试与回神像等配置，并优化征讨之花领奖流程 (#3180 #3211) @1004452714
 - 自动秘境和自动首领讨伐新增奖励名称与数量识别、跨轮汇总及 JS 返回结果支持 (#3208) @1004452714
 - 修复自动幽境危战切换队伍时可能误选首领的问题 (#3206) @bling-yshs
 - 适配新版秘境交互快捷键流程 (#3230) @1004452714
@@ -453,7 +453,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",s
 - 新增 MeoW 通知推送支持 (#3187) @pboymt
 - 优化兑换码提醒和弹窗，支持国服、国际服分栏展示及分别控制通知 (#3207 #3217) @zaodonganqi
 - **新增 PP-OCRv6 模型，优化 Paddle OCR 的小图、缩放与检测框坐标处理** (#3202) @zaodonganqi
-- Windows Graphics Capture HDR 模式下传���选项使用阈值后OCR (#3134) @Jac0b-Shi
+- Windows Graphics Capture HDR 模式下传送选项使用阈值后OCR (#3134) @Jac0b-Shi
 - 启动调整 BetterGI 进程优先级为普通（解决windows计划任务启动软件时候变成低优先级进程的问题）
 - 修复地图遮罩空荧酒馆地图部分独立地图的数据筛选
 - 优化任务状态机的转场等待与当前节点重试判定，避免中间态超时被误计为当前节点重试 (#3182) @ShadowLemoon
@@ -481,7 +481,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",s
 </div>
 <div class="body"><pre>原神 6.6 版本适配（新角色、空之神殿地图、传送点、七圣召唤），莉奈娅挖矿改用 YOLO 模型等
 
-### 版��适配
+### 版本适配
 - 新增 6.6 角色识别数据
 - 更新七圣召唤角色牌配置至 6.6 (#3132) @haokaiyang
 - 更新传送点数据 (#3128) @JamisHoo
@@ -510,7 +510,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",s
 - BvLocator 支持异步重试回调、动态参数重载、超时和重试间隔设置 (#3106 #3117) @1004452714
 - 脚本引擎提供对战斗策略目录的访问 (#3111) @1004452714
 - 添加通过 OCR 识别当前角色 UID 的 JS API (#2988) @Kirito520Asuna
-- JS ��取小地图位置坐标新增 matchingMethod 参数
+- JS 获取小地图位置坐标新增 matchingMethod 参数
 - 修复某些 JS 回调在突然终止后弹出 v8 报错 (#3072) @zaodonganqi
 - 修复模块被导入时副作用代码被重复执行 (#3070) @breadgrocery
 
@@ -567,7 +567,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",s
 - 翻译流程排除部分动态文本场景 
 - 捕获 OpenCV 异常并增强稳定性 (#2985) @physligl
 - 处理桌面组合禁用时的主题应用异常 (#2678) 
-- 优化 config.json 读写失败处理：读取失败自动备份并报错 
+- 优化 config.json 读写失败处理：读取失败自动备份并报�� 
 - 回滚“文本识别模糊匹配”相关改动，解决自动拾取卡的问题 (#2799) 
 - 文档链接统一增加 www 前缀 (#2996) @1004452714</pre></div>
 <div class="download"><a href="https://github.com/babalae/better-genshin-impact/releases/download/0.60.0/BetterGI.Install.0.60.0.exe" target="_blank">下载此版本</a></div>
@@ -577,7 +577,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",s
 <h2><a href="https://github.com/babalae/better-genshin-impact/releases/tag/0.59.1" target="_blank">0.59.1 BUG修复</a></h2>
 <div class="meta"><span class="version">版本: 0.59.1</span><span>发布: 2026/3/27 03:03:33</span></div>
 </div>
-<div class="body"><pre>- 回滚快捷���送支持自动点击按钮的功能 #1599 
+<div class="body"><pre>- 回滚快捷传送支持自动点击按钮的功能 #1599 
 - 自动烹饪支持满熟练度自动停止任务 #2958
 - JS脚本文件夹支持文件重命名功能 (#2960) @Hijiwos
 - 地图追踪添加不切换队伍配置，在自动地脉花功能上使用 #2955 @ddaodan</pre></div>
@@ -590,7 +590,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",s
 </div>
 <div class="body"><pre>## 自动烹饪
 **自动烹饪修改成独立任务** (#2949)
-- 解决了了��跳墙无法烹饪成功的问题
+- 解决了了仙跳墙无法烹饪成功的问题
 - 支持连续对一个菜品进行烹饪
 
 ## 实时任务
@@ -614,7 +614,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",s
 - 选择鱼饵增加等待时间，以降低鱼饵尚未出现时执行动作的频率 (#2900) @FishmanTheMurloc
 
 ## 其他
-- **修复JSON序列化问题，本质原因是OCR模块指针指向的内存出现错误，感谢群友 焦���玛奇朵
+- **修复JSON序列化问题，本质原因是OCR模块指针指向的内存出现错误，感谢群友 焦糖玛奇朵
  提供环境协助定位！**。
 - **删除多余的启动游戏逻辑，解决启动一条龙时弹出多游戏启动失败的警告的问题** #2943 #2942 
 - 检查游戏内小地图锁定配置 #1371 
@@ -636,7 +636,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",s
 
 ## 地图遮罩
 - 大地图遮罩默认不开启
-- **加入小地图遮罩(#2830) （注意在地下环境、独立地图不可用）**
+- **加入���地图遮罩(#2830) （注意在地下环境、独立地图不可用）**
 - 地图遮罩实时任务内匹配操作异步化，不再阻塞自动拾取等其他触发器
 - 修复UI线程死锁的问题
 
@@ -699,7 +699,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",s
 
 ## 地图遮罩
 - **优化地图遮罩UI，添加快捷键** (#2775) @zaodonganqi
-- 地图遮罩开关实���生效，关闭时立即隐藏
+- 地图遮罩开关实时生效，关闭时立即隐藏
 - 独立任务运行时自动关闭地图遮罩，避免干扰
 - 日志遮罩扩大行数显示限制 (#2773) @zaodonganqi
 - UI变化后30s内所有触发器执行一遍，**解决地图遮罩控件部分场景下残留的问题（同时也修复了黑屏不点击的问题）**
@@ -742,7 +742,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",s
 
 
 
-## 调度器与自动战斗
+## 调度器与自动��斗
 - 新增一条龙配置的重命名与删除 (#2658) @1004452714
 - 简易策略支持中键滚动 (#2660) @zaodonganqi
 - JS的设置UI添加级联选择 (#2667) @1004452714
@@ -764,7 +764,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",s
 - 自动拾取文本识别帧间连续性检查 (#2676) @zaodonganqi
 - **添加进出千星以刷新木材CD的能力** #2677 #2682 @zaodonganqi
 - 七圣召唤不再等待吞星之鲸加血 (#2679)
-- 修复部分组件未随主题变更颜色 #2644 @emako
+- 修复部分组件未随主题变��颜色 #2644 @emako
 - 优化更新界面UI与交互</pre></div>
 <div class="download"><a href="https://github.com/babalae/better-genshin-impact/releases/download/0.56.2/BetterGI.Install.0.56.2.exe" target="_blank">下载此版本</a></div>
 </div>
@@ -847,7 +847,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",s
 - **修复自动秘境使用指定树脂数量超出实际树脂数量时，不会自动退出秘境的问题**
 - 修复重复退出秘境的问题
 - 优化战斗相关的内存释放 (#2416) @kaedelcb
-- 优化自动战斗出战角色识别，修复��分场景下无法正常识别出战角色的问题
+- 优化自动战斗出战角色识别，修复部分场景下无法正常识别出战角色的问题
 - 延长秘境载入判断时间 #2470
 
 ## 地图追踪
@@ -861,7 +861,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",s
 - 退回到主界面函数支持识别更多场景
 - 暴露设置时间方法（跳过动画实测未生效） (#2426) @zaodonganqi
 - 脚本读取图片时支持调整到指定尺寸 (#2446) @breadgrocery
-- 时瞬方法的修改 (#2466) @jiegedabaobei
+- 时瞬方法���修改 (#2466) @jiegedabaobei
 - UseGadgetHandler 支持最大CD参数
 - 增加模块导入的支持 (#2494) @1004452714 @breadgrocery
 
@@ -902,7 +902,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",s
 - 修复部分场景下偶发的遮罩窗口不展示问题 @JamisHoo
 - 优化聚集材料命令/联机时禁止自动派遣 (#2374) @kaedelcb
 - 修复 AutoDomainParam 泛型定义 @breadgrocery
-- 修复角色���别失败保存图片路径不正确的问题 (#2354) @zaodonganqi
+- 修复角色识别失败保存图片路径不正确的问题 (#2354) @zaodonganqi
 - 脚本仓库支持导入私有仓库 @ShadowLemoon
 - 单测代码优化 @FishmanTheMurloc
 
@@ -925,7 +925,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",s
 ## 幽境危战
 - 延长传送等待时间
 - 修复树脂不足情况下自动幽境危战无法正常退出的问题 #2241
-- 修复自动幽境危战停止时弹出错误提示窗口的问题
+- 修复自动幽境危战停��时弹出错误提示窗口的问题
 - 调整浓缩树脂识别范围，解决V4模型无法准确识别浓缩树脂个数的问题 #2185
 
 ## 地图追踪 &amp; 自动战斗
@@ -935,7 +935,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",s
 - 地图追踪脚本支持指定地图匹配方式
 - 新增战后琴拾取/地图追踪聚材料命令 (#2320) @kaedelcb
 - 优化盾奶位功能/旋转寻敌 (#2292) @kaedelcb
-- 挪德卡莱中心点���新（修复不会自动选择挪德卡莱的问题）/联机时不执行自动派遣 (#2323) @kaedelcb
+- 挪德卡莱中心点更新（修复不会自动选择挪德卡莱的问题）/联机时不执行自动派遣 (#2323) @kaedelcb
 
 ## JS脚本 &amp; 通知
 - 添加ServerChan通知 (#2235) @nullpluto
@@ -947,7 +947,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",s
 
 ## 其他
 - 本地仓库使用全新版本
-- 优化渊下宫文字的识别，修复文本识别替换功能的问题 @JamisHoo
+- 优化渊下宫文字的识别，修��文本识别替换功能的问题 @JamisHoo
 - 优化对进入主界面的判断
 - 优化快速购买时候，对洞天的识别率
 - 重构服务器重置时间处理 (#2160) @bhbghghbgb
@@ -1100,7 +1100,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",s
 - 调度器添加地图追踪文件时自动聚焦搜索框 (#1916) @Arkadegong
 - 调度器配置中增加执行成功任务跳过执行配置 (#1893) @mfkvfhpdx
 - 解决调度器为空时程序假死问题 (#1947) @Datouyu666
-- 重构添加地图追踪任务页面的搜索功能，同时添加深度搜索功能。修复了搜索��能形同虚设，只能搜索最表面父文件夹的问题。 (#1980) @Datouyu666
+- 重构添加地图追踪任务页面的搜索功能，同时添加深度搜索功能。修复了搜索功能形同虚设，只能搜索最表面父文件夹的问题。 (#1980) @Datouyu666
 
 ## 地图追踪
 - **实现分层地图的识别，优化视角识别算法**@Limint
@@ -1119,7 +1119,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",s
 - 修复地图追踪中角色公转的场景，持续角度一直未在5度内时，直接强制等到转向到目标位置 #1644
 
 ## 通知
-- 给telegramNotifier添加代理功能���持 (#1890) @xoipz
+- 给telegramNotifier添加代理功能支持 (#1890) @xoipz
 - 修复 webhook 通知新版本报错的问题 @wy3057
 - 新增 Discord 通知 (#1903) @Small-Ku
 
@@ -1155,7 +1155,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",s
 ## 自动拾取
 * 优化文字识别功能，使用新的文字区域检测方式减少CPU消耗（**不会出现 100% CPU的情况了**）
 * 默认不开启拾取白名单机制，减少无用的OCR识别
-* 软件自带默认黑名单与用户配置黑名单拆分，不会再出现用户配置的黑名单被覆盖的情况��
+* 软件自带默认黑名单与用户配置黑名单拆分，不会再出现用户配置的黑名单被覆盖的情况了
 * 配置黑白名单可实时生效
 * 修复自动拾取展示文本可能缺失标点的问题
 * 更新自动拾取默认黑名单列表 @RRRR623 
@@ -1202,7 +1202,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",s
 ## 改动
 * 修复非 1080P 窗口下（2K、4K等），自动秘境无法正常使用树脂的问题
 * 修复只有原粹树脂情况下，用尽树脂时无法正常退出秘境的问题
-* 修复其他树脂存在，但是���粹树脂耗尽的情况下，会自动退出秘境的问题
+* 修复其他树脂存在，但是原粹树脂耗尽的情况下，会自动退出秘境的问题
 
 
 🌩️ [Github 下载太慢？ 点我访问更多更新渠道](https://bettergi.com/download.html)
@@ -1236,7 +1236,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",s
 * 战斗后自动拾取优化 @Scarlet1ssimo
 * 将路径追踪相关的日志改为debug级别 (#1645) (#1684) @Patrick-Ze
 
-## ���本仓库
+## 脚本仓库
 * 修改底层下载逻辑，下载源从CF更换为更多Git仓库
 * 去除自动更新逻辑，改为手动更新，减少上游压力
 * 地图追踪和JS脚本添加 README.md 的详情展示
@@ -1276,7 +1276,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",s
 <div class="meta"><span class="version">版本: 0.45.1</span><span>发布: 2025/5/10 21:52:05</span></div>
 </div>
 <div class="body"><pre>## 截图器
-* **修复 0xc0000005 闪退问���** @Takaranoao
+* **修复 0xc0000005 闪退问题** @Takaranoao
 * 修复WGC关闭时候报错 #1419
 
 ## 自动拾取
@@ -1301,7 +1301,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",s
 - 修复飞行过程中CPU飙升的问题
 - 修复4号位地图追踪时不切人的放技能的问题
 - **地图特征使用二进制文件存储，减小文件体积，大幅提升特征数据加载速度** @shatyuka
-- 为凌晨4点领取月卡的逻���添加了更多触发点 @mfkvfhpdx
+- 为凌晨4点领取月卡的逻辑添加了更多触发点 @mfkvfhpdx
 - 打开地图时判断是否存在探索奖励，并自动领取（需要在设置中打开） @mfkvfhpdx 
 - 战斗后拾取逻辑小优化 @Scarlet1ssimo 
 - 识别选择队伍后队伍切换成功的场景，减少因为切换时间过长而引发的队伍切换失败的问题 #1457
@@ -1320,7 +1320,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",s
 - 遮罩窗口UI优化支持缩放，日志窗口添加阴影 (#1477、#1478)  @shatyuka
 - 修复快速传送（手动触发）后自动拾取失效的问题 #1130
 - 自动剧情关闭弹出页前判断是否是大地图的弹出页面，以防误识别 #1466
-- 发送通知时，添加延迟让图片先发送，时间戳与事件之间��加换行 @MisakaAldrich
+- 发送通知时，添加延迟让图片先发送，时间戳与事件之间添加换行 @MisakaAldrich
 - 修复提示框内容过长时，对话框无法完整显示的问题 (#1513) @breadgrocery
 - 优化一些报错和日志提示
 - 支持5.6新角色的识别
@@ -1351,7 +1351,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",s
 <div class="meta"><span class="version">版本: 0.44.3</span><span>发布: 2025/4/5 19:17:27</span></div>
 </div>
 <div class="body"><pre>* 依赖库OpenCvSharp4、PaddleOCR版本更新 @Takaranoao
-* 修复 BitBlt 会崩溃的问题，以及 BitBlt 性能的极致���化 @Takaranoao
+* 修复 BitBlt 会崩溃的问题，以及 BitBlt 性能的极致优化 @Takaranoao
 * WGC帧率控制
 * WGC反复启停优化 @FishmanTheMurloc
 * JS脚本能力添加 @physligl
